@@ -206,3 +206,83 @@ assert.strictEqual(combinePathsUri(), "/");
 //     "trojan",
 //   ),
 // );
+
+// NO 5
+// In this lab, you will create a function that filters an array of objects and returns only those objects that match all key-value pairs in a given source object.
+
+// Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
+
+// User Stories:
+
+// You should have a whatIsInAName function that accepts two arguments, an array of objects and a source object.
+// The whatIsInAName function should return a new array containing only the objects from the collection that have all the key–value pairs present in the source object.
+// If no objects match all the key–value pairs from the source, the function should return an empty array. For example:
+
+// function whatIsInAName(arr, obj) {
+//   let keys = Object.keys(obj);
+
+//   let result = arr.filter((item) =>
+//     keys.every((key) => item[key] === obj[key]),
+//   );
+
+//   return result;
+// }
+
+// console.log(
+//   whatIsInAName(
+//     [{ apple: 1, bat: 2 }, { bat: 2 }, { apple: 1, bat: 2, cookie: 2 }],
+//     { apple: 1, bat: 2 },
+//   ),
+// );
+
+// NO 6
+
+// In this lab, you will build a calculator that takes a number and returns the sum of all prime numbers that are less than or equal to that number.
+
+// Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
+
+// User Stories:
+
+// You should have a sumPrimes function that accepts a number as an argument.
+// The sumPrimes function should return the sum of all prime numbers less than or equal to the provided number.
+// If the input number is less than 2, the function should return 0.
+
+// solution
+
+// function sumPrimes(num) {
+//   if (num < 2) {
+//     return 0;
+//   }
+
+//   let arr = [];
+
+//   for (let i = 0; i <= num; i++) {
+//     arr.push(i);
+//   }
+
+//   let result = 0;
+
+//   arr = arr.slice(3);
+
+//   for (let i = 0; i < arr.length; i++) {
+//     if (checkPrime(arr[i])) {
+//       result += arr[i];
+//     }
+//   }
+
+//   function checkPrime(num) {
+//     for (let i = 2; i <= num; i++) {
+//       if (num % i === 0 && i !== 1 && i !== num) {
+//         return false;
+//       }
+//     }
+
+//     console.log(num);
+
+//     return true;
+//   }
+
+//   return result + 2;
+// }
+
+// console.log(sumPrimes(977));
