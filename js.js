@@ -108,3 +108,101 @@ assert.strictEqual(combinePathsUri(), "/");
 // }
 
 // console.log(getIndexToIns([40, 60], 50));
+
+// NO 3
+
+// Compare two arrays and return a new array with any items only found in one of the two given arrays, but not both. In other words, return the symmetric difference of the two arrays.
+
+// Example:
+
+// Array A: ["diamond", "stick", "apple"]
+
+// Array B: ["stick", "emerald", "bread"]
+
+// Result: ["diamond", "apple", "emerald", "bread"]
+
+// Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
+
+// User Stories:
+
+// Your function diffArray should return an array.
+// Your function should take two arguments, both of which are arrays.
+// Your function should make use of the filter method.
+// Your function should return the symmetric difference of the two arrays.
+// Your function should return an empty array if there is no symmetric difference.
+
+// solution
+// function diffArray(arr1, arr2) {
+//   let result1 = arr1.filter((item) => {
+//     console.log(arr2.indexOf(item));
+//     if (arr2.indexOf(item) == -1) {
+//       return item;
+//     }
+//   });
+
+//   let result2 = arr2.filter((item) => {
+//     if (arr1.indexOf(item) == -1) {
+//       return item;
+//     }
+//   });
+
+//   return [...result1, ...result2];
+
+//   //   return filter;
+// }
+
+// console.log(
+//   diffArray(["car", "bike", "bus"], ["bike", "train", "plane", "bus"]),
+// );
+
+// NO 4
+
+// In this lab, you will create a function that takes an initial array as its first argument, followed by one or more additional arguments representing the values to remove.
+
+// Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
+
+// User Stories:
+
+// You should have a destroyer function that accepts an array and one or more additional arguments.
+// The destroyer function should return a new array excluding all elements from the first argument that match any of the subsequent arguments.
+// The function must accept an indeterminate number of arguments.
+
+// solution
+
+// function destroyer(arr, ...args) {
+//   console.log(args);
+
+//   let result = arr.filter((item) => {
+//     if (!args.includes(item)) {
+//       return item;
+//     }
+//   });
+
+//   return result;
+// }
+
+// console.log(
+//   destroyer(
+//     [
+//       "possum",
+//       "trollo",
+//       12,
+//       "safari",
+//       "hotdog",
+//       92,
+//       65,
+//       "grandma",
+//       "bugati",
+//       "trojan",
+//       "yacht",
+//     ],
+//     "yacht",
+//     "possum",
+//     "trollo",
+//     "safari",
+//     "hotdog",
+//     "grandma",
+//     "bugati",
+//     "trojan",
+//   ),
+// );
